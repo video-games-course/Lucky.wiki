@@ -151,4 +151,6 @@ https://play.google.com/store/apps/details?id=com.percent.royaldice
 שיש בשביל גלגל המזל שיסתובב במשחק שלי.
 אבל אין פה גרף התקדמות ב משחק, משחק זה הוא לגמרי משחק הימורים קלאסי.
 https://play.google.com/store/apps/details?id=com.kamagames.slotist
+![Luckyy](https://github.com/video-games-course/Lucky/assets/74672386/e0d8e2ab-6c28-4d38-9dee-5f4fc71f249d)
+
 </div>
