@@ -153,4 +153,6 @@ https://play.google.com/store/apps/details?id=com.percent.royaldice
 https://play.google.com/store/apps/details?id=com.kamagames.slotist
 ![Luckyy](https://github.com/video-games-course/Lucky/assets/74672386/e0d8e2ab-6c28-4d38-9dee-5f4fc71f249d)
 
+קישור לטריילר ביוטיוב https://youtu.be/DF-Sx7X0CNI
+
 </div>
